@@ -1,0 +1,11 @@
+defect,rows_injected
+lessons: exact duplicate rows,974
+lessons: staff demo accounts,140
+purchases: amount stored with a currency sign or commas,821
+purchases: exact duplicate rows,117
+students: exact duplicate rows,71
+"students: joined date in DD/MM/YYYY (old CRM, before May 2025)",1294
+students: missing learning goal,493
+students: missing start-delay reason,404
+tickets: closed before it was opened (time zone slip),64
+tickets: exact duplicate rows,87
