@@ -1,0 +1,14 @@
+Date = ADDCOLUMNS ( CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2026, 9, 30 ) ), "Month", FORMAT ( [Date], "YYYY-MM" ), "Quarter", YEAR ( [Date] ) & "-Q" & QUARTER ( [Date] ) )
+
+Students = COUNTROWS ( students )
+Students Judged = CALCULATE ( [Students], students[renewal_known] = 1 )
+First Renewal Rate = DIVIDE ( CALCULATE ( [Students], students[renewal_known] = 1, students[renewed] = 1 ), [Students Judged] )
+Did Not Renew % = 1 - [First Renewal Rate]
+Quick Start % = DIVIDE ( CALCULATE ( [Students], students[completed_21d] >= 3 ), [Students] )
+Waited for Tutor % = DIVIDE ( CALCULATE ( [Students], students[start_delay_reason] = "Waiting for tutor" ), [Students] )
+Median Days to First Lesson = MEDIAN ( students[days_to_first_lesson] )
+Stopped Students = CALCULATE ( [Students], students[stopped] = 1 )
+Stopped with Lessons Left % = DIVIDE ( CALCULATE ( [Stopped Students], students[lessons_left] > 0 ), [Stopped Students] )
+Unused Lesson Value = SUMX ( FILTER ( students, students[stopped] = 1 ), students[lessons_left] * DIVIDE ( students[revenue_usd], students[lessons_bought] ) )
+Revenue per Student = DIVIDE ( SUM ( students[revenue_usd] ), [Students] )
+First Renewal Rate LY = CALCULATE ( [First Renewal Rate], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
