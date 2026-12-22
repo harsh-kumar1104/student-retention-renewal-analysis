@@ -1,0 +1,15 @@
+dimension,segment,students,renewed_pct,revenue_per_student
+First package,4 lessons,1700,64.6,662
+First package,8 lessons,1917,58.3,719
+First package,12 lessons,1096,54.3,784
+First package,20 lessons,525,38.7,847
+Learning goal,Skill,1996,58.3,755
+Learning goal,School support,1668,58.2,724
+Learning goal,Not recorded,350,56.6,708
+Learning goal,Exam,1224,55.9,690
+Subject group,Languages,971,59.8,633
+Subject group,Math,1163,58.9,651
+Subject group,Coding,848,58.0,899
+Subject group,Music,789,57.4,717
+Subject group,Sciences,852,56.0,727
+Subject group,Test Prep,615,53.2,794

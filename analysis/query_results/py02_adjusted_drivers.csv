@@ -1,0 +1,4 @@
+signal,students,odds_ratio,ci95_low,ci95_high,adjusted_renewal_with_pct,adjusted_renewal_without_pct
+Fewer than 3 lessons by day 21,1585,0.42,0.37,0.48,43.2,63.8
+Waited over 7 days for a tutor,1065,0.65,0.56,0.76,49.7,59.6
+Ticket open over 48 hours,191,0.76,0.57,1.03,51.6,57.8

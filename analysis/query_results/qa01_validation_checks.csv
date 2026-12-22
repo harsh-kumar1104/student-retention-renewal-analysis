@@ -1,0 +1,15 @@
+n,check_name,expected,actual,result
+1,Unique raw students = students in mart,7183,7183,PASS
+2,Unique raw purchases = purchases in mart,16785,16785,PASS
+3,Unique raw lessons without demo = clean lessons,162496,162496,PASS
+4,Revenue in mart = revenue in purchases (cents),466765261,466765261,PASS
+5,Amounts that differ from lessons x price x (1 - discount) by over 1 cent,0,0,PASS
+6,Join date differs from first purchase date,0,0,PASS
+7,Students who used more lessons than they bought,0,0,PASS
+8,Lessons before the first purchase,0,0,PASS
+9,Purchase numbers with a gap,0,0,PASS
+10,Unmapped lesson statuses,0,0,PASS
+11,Lessons after the data cut-off,0,0,PASS
+12,Renewed students with one purchase,0,0,PASS
+13,Students counted in the cohort table,7183,7183,PASS
+14,Tickets with a negative resolution time,0,0,PASS

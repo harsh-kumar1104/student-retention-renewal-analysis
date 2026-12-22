@@ -1,0 +1,106 @@
+student_id,joined_date,country,subject,risk_score,lessons_by_day_21,missed_by_day_21,start_delay_reason,changed_tutor,slow_tickets,lessons_left,unused_value_usd,first_action
+S07145,2026-08-29,United States,Computer Science,4,0,1,Waiting for tutor,f,0,18,567,Book the first lesson
+S07169,2026-08-31,United Kingdom,Computer Science,4,0,1,Waiting for tutor,f,0,16,541,Book the first lesson
+S07110,2026-08-26,United States,Math,4,0,0,Waiting for tutor,f,0,18,498,Book the first lesson
+S07166,2026-08-30,United States,Spanish,4,0,0,Waiting for tutor,f,0,10,238,Book the first lesson
+S06991,2026-08-19,United States,AP Calculus,4,0,2,Waiting for tutor,f,0,6,235,Book the first lesson
+S07102,2026-08-26,United States,AP Calculus,4,0,0,Waiting for tutor,f,0,4,150,Book the first lesson
+S06895,2026-08-13,United States,Math,4,0,0,Waiting for tutor,f,0,5,140,Book the first lesson
+S07179,2026-08-31,United States,Computer Science,4,0,0,Waiting for tutor,f,0,3,131,Book the first lesson
+S07028,2026-08-22,Singapore,Math,4,0,0,Waiting for tutor,f,0,3,83,Book the first lesson
+S06870,2026-08-12,United States,Computer Science,4,0,1,Waiting for tutor,f,0,2,78,Book the first lesson
+S07062,2026-08-24,United Arab Emirates,Physics,4,0,0,Waiting for tutor,f,0,2,62,Book the first lesson
+S06871,2026-08-12,United States,Math,4,0,1,Waiting for tutor,f,0,2,51,Book the first lesson
+S07017,2026-08-21,United States,Chemistry,4,0,0,Waiting for tutor,f,0,1,31,Book the first lesson
+S07008,2026-08-20,Australia,Spanish,4,2,0,Waiting for tutor,f,1,1,27,"Close the ticket, then call"
+S06917,2026-08-15,United States,Biology,4,0,1,Waiting for tutor,f,0,0,0,Book the first lesson
+S06930,2026-08-15,United States,Math,4,0,0,Waiting for tutor,f,0,0,0,Book the first lesson
+S06923,2026-08-15,United States,Python,3,1,0,Waiting for tutor,f,0,16,575,Agree a weekly plan
+S07049,2026-08-23,United Arab Emirates,Computer Science,3,0,0,Not recorded,f,0,16,527,Book the first lesson
+S07064,2026-08-24,United States,Piano,3,2,0,Waiting for tutor,f,0,15,411,Agree a weekly plan
+S06926,2026-08-15,United Kingdom,English,3,1,1,Waiting for tutor,f,0,17,391,Agree a weekly plan
+S07035,2026-08-22,Canada,Singing,3,2,1,Waiting for tutor,f,0,16,383,Agree a weekly plan
+S07162,2026-08-30,Australia,Physics,3,1,0,Waiting for tutor,f,0,11,352,Agree a weekly plan
+S06878,2026-08-12,United States,Python,3,1,0,Waiting for tutor,f,0,11,337,Agree a weekly plan
+S07118,2026-08-27,Canada,Spanish,3,2,0,Waiting for tutor,f,0,16,284,Agree a weekly plan
+S07015,2026-08-21,United States,SAT,3,2,2,Waiting for tutor,f,0,7,281,Move to a better time
+S07078,2026-08-25,Canada,Chemistry,3,1,0,Waiting for tutor,f,0,8,279,Agree a weekly plan
+S07168,2026-08-31,United States,Computer Science,3,2,0,Waiting for tutor,f,0,8,270,Agree a weekly plan
+S07066,2026-08-24,United States,Physics,3,2,1,Waiting for tutor,f,0,8,245,Agree a weekly plan
+S06934,2026-08-15,United States,Math,3,2,0,Waiting for tutor,f,0,8,242,Agree a weekly plan
+S07161,2026-08-30,United Arab Emirates,SAT,3,2,0,Waiting for tutor,f,0,6,230,Agree a weekly plan
+S07085,2026-08-25,United Kingdom,Computer Science,3,1,0,Waiting for tutor,f,0,6,218,Agree a weekly plan
+S06922,2026-08-15,United States,Python,3,1,1,Waiting for tutor,f,0,8,216,Agree a weekly plan
+S07143,2026-08-29,United States,Chemistry,3,2,1,Waiting for tutor,f,0,8,214,Agree a weekly plan
+S06904,2026-08-14,United States,Physics,3,2,0,Waiting for tutor,f,0,7,210,Agree a weekly plan
+S06883,2026-08-12,United Kingdom,SAT,3,2,0,Waiting for tutor,f,0,5,201,Agree a weekly plan
+S07107,2026-08-26,United Kingdom,Computer Science,3,1,1,Waiting for tutor,f,0,6,200,Agree a weekly plan
+S07080,2026-08-25,Canada,English,3,2,0,Waiting for tutor,t,0,8,200,Agree a weekly plan
+S07097,2026-08-26,Australia,English,3,2,1,Waiting for tutor,f,0,7,183,Agree a weekly plan
+S07033,2026-08-22,United States,Piano,3,1,1,Waiting for tutor,f,0,6,175,Agree a weekly plan
+S06971,2026-08-18,Canada,Computer Science,3,2,2,Waiting for tutor,f,0,5,163,Move to a better time
+S06993,2026-08-19,United States,Physics,3,2,0,Waiting for tutor,f,0,5,157,Agree a weekly plan
+S07048,2026-08-23,United States,Guitar,3,1,0,Waiting for tutor,f,0,5,147,Agree a weekly plan
+S07103,2026-08-26,United States,Spanish,3,2,1,Waiting for tutor,f,0,6,146,Agree a weekly plan
+S07091,2026-08-25,United States,Computer Science,3,2,1,Waiting for tutor,f,0,4,146,Agree a weekly plan
+S06982,2026-08-18,United States,Physics,3,2,0,Waiting for tutor,f,0,5,146,Agree a weekly plan
+S07174,2026-08-31,United States,Biology,3,1,0,Waiting for tutor,f,0,5,144,Agree a weekly plan
+S07146,2026-08-29,United States,AP Calculus,3,2,0,Waiting for tutor,f,0,4,143,Agree a weekly plan
+S07108,2026-08-26,United Arab Emirates,Singing,3,2,0,Waiting for tutor,f,0,4,141,Agree a weekly plan
+S06903,2026-08-14,United States,Biology,3,2,0,Waiting for tutor,f,0,6,139,Agree a weekly plan
+S07126,2026-08-28,United States,Guitar,3,1,1,Waiting for tutor,f,0,5,138,Agree a weekly plan
+S07088,2026-08-25,Australia,AP Calculus,3,2,1,Waiting for tutor,f,0,4,138,Agree a weekly plan
+S06913,2026-08-14,United States,English,3,2,0,Waiting for tutor,f,0,6,136,Agree a weekly plan
+S07155,2026-08-30,United States,English,3,2,0,Waiting for tutor,f,0,5,130,Agree a weekly plan
+S07133,2026-08-28,United States,Spanish,3,2,0,Waiting for tutor,f,0,5,130,Agree a weekly plan
+S06854,2026-08-11,United States,Piano,3,2,0,Waiting for tutor,t,0,4,129,Agree a weekly plan
+S07060,2026-08-24,Singapore,Physics,3,1,1,Waiting for tutor,f,0,4,128,Agree a weekly plan
+S06881,2026-08-12,United States,Math,3,1,0,Waiting for tutor,f,0,4,124,Agree a weekly plan
+S07134,2026-08-28,United States,Computer Science,3,1,0,Waiting for tutor,f,0,3,122,Agree a weekly plan
+S07151,2026-08-29,United States,Chemistry,3,2,0,Waiting for tutor,f,0,4,116,Agree a weekly plan
+S07071,2026-08-24,Canada,Computer Science,3,1,0,Waiting for tutor,f,0,3,115,Agree a weekly plan
+S06949,2026-08-16,United Kingdom,SAT,3,1,1,Waiting for tutor,f,0,3,113,Agree a weekly plan
+S07096,2026-08-26,Canada,Python,3,2,0,Waiting for tutor,f,0,3,112,Agree a weekly plan
+S06967,2026-08-17,Australia,SAT,3,2,1,Waiting for tutor,f,0,2,108,Agree a weekly plan
+S06980,2026-08-18,Singapore,English,3,2,0,Waiting for tutor,f,0,4,103,Agree a weekly plan
+S06877,2026-08-12,Canada,Physics,3,1,1,Waiting for tutor,f,0,3,101,Agree a weekly plan
+S07141,2026-08-28,Singapore,Biology,3,2,1,Not recorded,f,1,3,98,"Close the ticket, then call"
+S07163,2026-08-30,Australia,Biology,3,2,0,Waiting for tutor,f,0,4,97,Agree a weekly plan
+S06944,2026-08-16,United States,Math,3,1,1,Waiting for tutor,f,0,4,94,Agree a weekly plan
+S07106,2026-08-26,United States,Spanish,3,1,0,Waiting for tutor,f,0,4,88,Agree a weekly plan
+S07057,2026-08-23,United Arab Emirates,Physics,3,1,0,Waiting for tutor,f,0,3,86,Agree a weekly plan
+S07063,2026-08-24,United Kingdom,English,3,2,0,Waiting for tutor,f,0,3,79,Agree a weekly plan
+S06890,2026-08-12,United States,SAT,3,2,1,Waiting for tutor,f,0,2,78,Agree a weekly plan
+S06997,2026-08-19,United States,Spanish,3,1,0,Waiting for tutor,f,0,3,78,Agree a weekly plan
+S06852,2026-08-11,United States,English,3,1,0,Waiting for tutor,f,0,3,77,Agree a weekly plan
+S06932,2026-08-15,United States,Computer Science,3,2,0,Waiting for tutor,f,0,2,76,Agree a weekly plan
+S06995,2026-08-19,United States,Math,3,2,1,Waiting for tutor,f,0,3,70,Agree a weekly plan
+S06964,2026-08-17,India,Math,3,1,0,Waiting for tutor,f,0,5,65,Agree a weekly plan
+S06866,2026-08-11,Singapore,Computer Science,3,1,1,Waiting for tutor,f,0,2,64,Agree a weekly plan
+S07014,2026-08-20,United States,Biology,3,2,0,Waiting for tutor,f,0,2,52,Agree a weekly plan
+S07181,2026-08-31,United States,SAT,3,1,0,Waiting for tutor,f,0,1,44,Agree a weekly plan
+S07129,2026-08-28,United Kingdom,English,3,2,0,Waiting for tutor,f,0,2,43,Agree a weekly plan
+S06919,2026-08-15,United States,Spanish,3,1,1,Waiting for tutor,f,0,2,42,Agree a weekly plan
+S07090,2026-08-25,United Kingdom,Computer Science,3,2,0,Waiting for tutor,f,0,1,40,Agree a weekly plan
+S06994,2026-08-19,Australia,Piano,3,1,0,Waiting for tutor,f,0,1,38,Agree a weekly plan
+S06931,2026-08-15,United States,Piano,3,1,0,Waiting for tutor,f,0,1,36,Agree a weekly plan
+S07156,2026-08-30,United States,Python,3,2,1,Waiting for tutor,f,0,1,36,Agree a weekly plan
+S07003,2026-08-20,United States,Physics,3,1,1,Waiting for tutor,f,0,1,33,Agree a weekly plan
+S06996,2026-08-19,United States,Spanish,3,1,0,Waiting for tutor,f,0,1,27,Agree a weekly plan
+S06954,2026-08-17,United Kingdom,Spanish,3,1,0,Waiting for tutor,f,0,1,27,Agree a weekly plan
+S07052,2026-08-23,United States,English,3,1,0,Waiting for tutor,f,0,1,24,Agree a weekly plan
+S06911,2026-08-14,United States,Chemistry,3,1,1,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06924,2026-08-15,United States,Python,3,2,3,Waiting for tutor,t,0,0,0,Move to a better time
+S07056,2026-08-23,United Kingdom,Math,3,2,1,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S07058,2026-08-23,United States,English,3,1,0,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S07137,2026-08-28,India,Chemistry,3,1,1,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06900,2026-08-13,India,Computer Science,3,2,2,Waiting for tutor,f,0,0,0,Move to a better time
+S07065,2026-08-24,United Kingdom,Math,3,2,0,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06999,2026-08-19,United States,Math,3,1,1,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S07175,2026-08-31,United Kingdom,Computer Science,3,1,1,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06983,2026-08-19,United Arab Emirates,English,3,1,2,Waiting for tutor,f,0,0,0,Move to a better time
+S07177,2026-08-31,United States,Math,3,2,1,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06887,2026-08-12,United States,Math,3,1,0,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S07041,2026-08-23,United Kingdom,Guitar,3,2,0,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06894,2026-08-12,United Kingdom,Computer Science,3,2,0,Waiting for tutor,f,0,0,0,Agree a weekly plan
+S06962,2026-08-17,United States,Physics,3,2,0,Waiting for tutor,f,0,0,0,Agree a weekly plan

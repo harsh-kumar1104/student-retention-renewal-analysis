@@ -1,0 +1,11 @@
+n,table_name,defect,affected,treatment
+1,students,Exact duplicate rows,71,Keep one row
+2,students,Joined date in DD/MM/YYYY,1294,Parse as day first
+3,students,Missing learning goal,493,"Label ""Not recorded"""
+4,students,Missing start-delay reason,404,"Label ""Not recorded"""
+5,purchases,Exact duplicate rows,117,Keep one row
+6,purchases,Amount stored as text with a currency sign,821,"Strip symbols, cast to number"
+7,lessons,Exact duplicate rows,974,Keep one row
+8,lessons,Staff demo accounts,140,Exclude
+9,tickets,Exact duplicate rows,87,Keep one row
+10,tickets,Closed before it was opened,64,"Blank the close time, leave out of speed figures"
